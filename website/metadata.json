@@ -1,0 +1,6 @@
+{
+  "name": "LankaLagoon Cruisers — Serandib Constructions",
+  "description": "Investor and charter showcase for the 10-passenger double-deck towable 5083 marine-aluminum lagoon catamaran engineered for Sri Lanka's dry-zone lagoons.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

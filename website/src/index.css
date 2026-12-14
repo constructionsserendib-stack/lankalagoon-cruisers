@@ -1,0 +1,71 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --brand-white: #FFFFFF;
+    --brand-surface: #FAFAFA;
+    --brand-ink: #111827;
+    --brand-red: #DC2626;
+    --brand-red-dark: #B91C1C;
+    --brand-red-light: #FEF2F2;
+  }
+
+  html {
+    font-family: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+    scroll-padding-top: 5.5rem;
+  }
+
+  .font-display {
+    font-family: "Outfit", "Plus Jakarta Sans", sans-serif;
+    letter-spacing: -0.025em;
+  }
+
+  .font-mono-num {
+    font-family: "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace;
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+input[type="range"].lagoon-slider {
+  -webkit-appearance: none;
+  appearance: none;
+  height: 6px;
+  border-radius: 999px;
+  background: rgba(17, 24, 39, 0.12);
+  outline: none;
+}
+
+input[type="range"].lagoon-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 20px;
+  height: 20px;
+  border-radius: 9999px;
+  background: #DC2626;
+  border: 3px solid #FFFFFF;
+  box-shadow: 0 2px 8px rgba(185, 28, 28, 0.32);
+  cursor: pointer;
+  transition: transform 150ms cubic-bezier(0.16, 1, 0.3, 1), background-color 150ms ease;
+}
+
+input[type="range"].lagoon-slider::-webkit-slider-thumb:hover {
+  transform: scale(1.12);
+  background: #B91C1C;
+}
+
+input[type="range"].lagoon-slider::-moz-range-thumb {
+  width: 20px;
+  height: 20px;
+  border-radius: 9999px;
+  background: #DC2626;
+  border: 3px solid #FFFFFF;
+  box-shadow: 0 2px 8px rgba(185, 28, 28, 0.32);
+  cursor: pointer;
+  transition: transform 150ms cubic-bezier(0.16, 1, 0.3, 1), background-color 150ms ease;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
